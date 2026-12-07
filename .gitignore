@@ -1,0 +1,21 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# 临时预览与中间产物
+preview*.html
+preview*.png
+check*.png
+figs*.png
+build*.py
+src*.json
+v2clean.html
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
